@@ -1,248 +1,136 @@
-<!DOCTYPE html>
-<html lang="en">
-
-<head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>React Projects for beginners</title>
-  <!-- ICON || FAVICON -->
-  <link rel="shortcut icon" type="image/png" href="/rp.png" />
-  <!-- FOR IE -->
-  <link rel="apple-touch-icon" type="image/png" href="/rp.png" />
-  <!-- FOR iPhone -->
-  <link rel="icon" type="image/png" href="/rp.png" />
-  <!-- FOR Browser Chrome, Opera, etc -->
-  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet"
-    integrity="sha384-T3c6CoIi6uLrA9TneNEoa7RxnatzjcDSCmG1MXxSR1GAsXEV/Dwwykc2MPK8M2HN" crossorigin="anonymous" />
-  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css" />
-  <link rel="stylesheet" href="./index.css" />
-</head>
-
-<body>
-  
- <!-- Hero Section with Background Image -->
- <section class="hero-section d-flex flex-row justify-content-start">
-  <div class="container p-3">
-    <div class="container-fluid d-inline-flex flex-row justify-content-between">
-      <div class="d-flex">
-        <img src="./assets/logo.png" alt="react-icon" class="hero-section-logo" />
-        <h1 class="hero-text"><span class="float-start">React</span><br />Projects for Beginners</h1>
-      </div>
-      <div class="d-flex ">
-        <img src="./Hacktoberfest_logo.svg" alt="Hacktober Fest Icon" class="Hacktoberfest_logo" />
-        <img src="" alt="" />
-      </div>
-    </div>
-    <!-- buttons -->
-    <div class="d-flex flex-row justify-content-start align-items-center mt-4 gap-3">
-        
-      <!-- Star Repo Icon -->
-      <div class="text-center">
-        <button class="btn custom-button" style="width: 50px; height: 50px; border-radius: 50%; display: flex; align-items: center; justify-content: center; background: linear-gradient(135deg, #ffcc00, #ff9900); box-shadow: 0 4px 8px rgba(0,0,0,0.1);">
-          <a href="https://github.com/ianshulx/React-projects-for-beginners" target="_blank" class="d-flex align-items-center justify-content-center">
-            <i class="bi bi-star-fill text-white" style="font-size: 20px;"></i>
-          </a>
-        </button>
-        <span style="font-size: 12px; margin-top: 5px; display: block; color: #00ffff;">Star Repo</span>
-      </div>
-
-      <!-- Fork Repo Icon -->
-      <div class="text-center">
-        <button class="btn custom-button" style="width: 50px; height: 50px; border-radius: 50%; display: flex; align-items: center; justify-content: center; background: linear-gradient(135deg, #00ffcc, #0099ff); box-shadow: 0 4px 8px rgba(0,0,0,0.1);">
-          <a href="https://github.com/ianshulx/React-projects-for-beginners/network" target="_blank" class="d-flex align-items-center justify-content-center">
-            <img src="./code-fork-solid.svg" style="width: 20px; color: white;">
-          </a>
-        </button>
-        <span style="font-size: 12px; margin-top: 5px; display: block; color: #00ffff;">Fork Repo</span>
-      </div>
-
-      <!-- Contributors Icon -->
-      <div class="text-center">
-        <button class="btn custom-button" style="width: 50px; height: 50px; border-radius: 50%; display: flex; align-items: center; justify-content: center; background: linear-gradient(135deg, #ff6699, #ff3366); box-shadow: 0 4px 8px rgba(0,0,0,0.1);">
-          <a href="https://github.com/ianshulx/React-projects-for-beginners/graphs/contributors" target="_blank" class="d-flex align-items-center justify-content-center">
-            <img src="./chess-king-solid.svg" style="width: 20px; color: white;">
-          </a>
-        </button>
-        <span style="font-size: 12px; margin-top: 5px; display: block; color: #00ffff;">Contributors</span>
-      </div>
-
-      <!-- Download Icon -->
-      <div class="text-center">
-        <button class="btn custom-button" style="width: 50px; height: 50px; border-radius: 50%; display: flex; align-items: center; justify-content: center; background: linear-gradient(135deg, #9ff5a9, #33f24a); box-shadow: 0 4px 8px rgba(0,0,0,0.1);">
-          <a href="https://github.com/ianshulx/React-projects-for-beginners/releases/tag/React" target="_blank" class="d-flex align-items-center justify-content-center">
-            <img src="./download.svg" style="width: 20px; color: white;">
-          </a>
-        </button>
-        <span style="font-size: 12px; margin-top: 5px; display: block; color: #00ffff;">Download</span>
-      </div>
-
-      <!-- Maintainer Icon -->
-      <div class="text-center">
-        <button class="btn custom-button" style="width: 50px; height: 50px; border-radius: 50%; display: flex; align-items: center; justify-content: center; background: linear-gradient(135deg, #a7ffa6, #b266ff); box-shadow: 0 4px 8px rgba(0,0,0,0.1);">
-          <a href="https://github.com/ianshulx" target="_blank" class="d-flex align-items-center justify-content-center">
-            <img src="./profile.svg" style="width: 20px; color: white;">
-          </a>
-        </button>
-        <span style="font-size: 12px; margin-top: 5px; display: block; color: #00ffff;">Maintainer</span>
-      </div>
-
-    </div>
-
-    
-    <div class="d-sm-block d-md-flex">
-      <a href="https://github.com/ianshulx/React-projects-for-beginners/stargazers">
-        <img src="https://img.shields.io/github/stars/ianshulx/React-projects-for-beginners?style=flat-square"
-          alt="GitHub stars" />
-      </a>
-      <a href="https://github.com/ianshulx/React-projects-for-beginners/network">
-        <img src="https://img.shields.io/github/forks/ianshulx/React-projects-for-beginners?style=flat-square"
-          alt="GitHub forks" />
-      </a>
-      <a href="https://github.com/ianshulx/React-projects-for-beginners/graphs/contributors">
-        <img src="https://img.shields.io/github/contributors/ianshulx/React-projects-for-beginners?style=flat-square"
-          alt="GitHub contributors" />
-      </a>
-      <a href="https://github.com/ianshulx/React-projects-for-beginners/issues">
-        <img src="https://img.shields.io/github/issues/ianshulx/React-projects-for-beginners?style=flat-square"
-          alt="GitHub issues" />
-      </a>
-      <a href="https://github.com/ianshulx/React-projects-for-beginners/pulls">
-        <img src="https://img.shields.io/github/issues-pr/ianshulx/React-projects-for-beginners?style=flat-square"
-          alt="GitHub pull requests" />
-      </a>
-      <a href="https://github.com/ianshulx/React-projects-for-beginners/watchers">
-        <img src="https://img.shields.io/github/watchers/ianshulx/React-projects-for-beginners?style=flat-square"
-          alt="GitHub watchers" />
-      </a>
-    </div>
-  </section>
-  </div>
-</section>
-
-  <!-- Project Section -->
-  <section>
-    <div class="container-fluid mt-5">
-      <div class="row">
-        <!-- <h2>Projects List</h2> -->
-        <div id="projects-container" class="mt-4"></div>
-      </div>
-    </div>
-  </section>
-
-  <section class="" style="padding: 20px">
-    <h1 class="hero-text ms-5">Our Contributors</h1>
-    <div id="contributors-box">
-      <ul id="contributors-list">
-        <!-- Contributors will be displayed here -->
-      </ul>
-    </div>
-  </section>
-
-  <!-- Footer -->
-
-  <footer class="bg-dark text-light text-center py-3">
-    <div class="container">
-      <a href="https://github.com/ianshulx"target="_blank"><i class="bi bi-github"></i></a>
-      &nbsp;
-      <a href="https://www.linkedin.com/in/ianshulx/"target="_blank"> <i class="bi bi-linkedin"></i></a>
-      &nbsp;
-      <a href="https://www.instagram.com/hackers.core/?hl=en" target="_blank"> <i class="bi bi-instagram"></i></a>
-      
-      <br>
-        This repository is licensed under the MIT license. See the
-        <a href="https://github.com/ianshulx/React-projects-for-beginners/blob/main/LICENSE"target="_blank">LICENSE
-        </a>
-        file for more information.
-      </p>
-    </div>
-  </footer>
-  <script>
-    // Replace with your GitHub repository URL
-    const repoUrl =
-      "https://api.github.com/repos/ianshulx/React-projects-for-beginners/contributors";
-
-    // Fetch contributors data from GitHub API
-    fetch(repoUrl)
-      .then((response) => response.json())
-      .then((data) => {
-        const contributorsList = document.getElementById("contributors-list");
-
-        // Loop through the contributors and create list items
-        data.forEach((contributor) => {
-          const listItem = document.createElement("li");
-          listItem.innerHTML = `
-                  <a href="${contributor.html_url}" target="_blank">
-                      <img src="${contributor.avatar_url}" alt="${contributor.login}" width="100" height="100">
-                      <p>${contributor.login}</p>
-                  </a>
-              `;
-          contributorsList.appendChild(listItem);
-        });
-      })
-      .catch((error) => {
-        console.error("Error fetching data:", error);
-      });
-  </script>
-  <script src="projects.js"></script>
-  <script src="C:\Users\Priya Karn\React-projects-for-beginners\Data.js"></script>
-
-
-
-  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"
-    integrity="sha384-C6RzsynM9kWDrMNeT87bh95OGNyZPhcTNXj1NW7RuBCsyN/o0jlpcV8Qyq46cDfL"
-    crossorigin="anonymous"></script>
-  <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
-
-  <svg version="1.1" xmlns="http://www.w3.org/2000/svg"
-		xmlns:xlink="http://www.w3.org/1999/xlink" x="0px" y="0px" width="100%" height="100%" viewBox="0 0 1600 900" preserveAspectRatio="xMidYMax slice">
-		<defs>
-			<linearGradient id="bg">
-				<stop offset="0%" style="stop-color:rgba(130, 158, 249, 0.06)"></stop>
-				<stop offset="50%" style="stop-color:rgba(76, 190, 255, 0.6)"></stop>
-				<stop offset="100%" style="stop-color:rgba(115, 209, 72, 0.2)"></stop>
-			</linearGradient>
-			<path id="wave" fill="url(#bg)" d="M-363.852,502.589c0,0,236.988-41.997,505.475,0
-	s371.981,38.998,575.971,0s293.985-39.278,505.474,5.859s493.475,48.368,716.963-4.995v560.106H-363.852V502.589z" />
-		</defs>
-		<g>
-			<use xlink:href='#wave' opacity=".3">
-				<animateTransform
-          attributeName="transform"
-          attributeType="XML"
-          type="translate"
-          dur="10s"
-          calcMode="spline"
-          values="270 230; -334 180; 270 230"
-          keyTimes="0; .5; 1"
-          keySplines="0.42, 0, 0.58, 1.0;0.42, 0, 0.58, 1.0"
-          repeatCount="indefinite" />
-			</use>
-			<use xlink:href='#wave' opacity=".6">
-				<animateTransform
-          attributeName="transform"
-          attributeType="XML"
-          type="translate"
-          dur="8s"
-          calcMode="spline"
-          values="-270 230;243 220;-270 230"
-          keyTimes="0; .6; 1"
-          keySplines="0.42, 0, 0.58, 1.0;0.42, 0, 0.58, 1.0"
-          repeatCount="indefinite" />
-			</use>
-			<use xlink:href='#wave' opacty=".9">
-				<animateTransform
-          attributeName="transform"
-          attributeType="XML"
-          type="translate"
-          dur="6s"
-          calcMode="spline"
-          values="0 230;-140 200;0 230"
-          keyTimes="0; .4; 1"
-          keySplines="0.42, 0, 0.58, 1.0;0.42, 0, 0.58, 1.0"
-          repeatCount="indefinite" />
-			</use>
-		</g>
-	</svg>
-</body>
-
-</html>
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Reactprojects — by SHREYAS A SHETTY</title><meta name="description" content="87 React subprojects in one showcase by SHREYAS A SHETTY.">
+<style>
+*{box-sizing:border-box}body{margin:0;font-family:Inter,system-ui,sans-serif;background:#050816;color:#eef2ff;overflow-x:hidden}
+.bg{position:fixed;inset:0;background:radial-gradient(600px 400px at 15% 10%,#164e6355,transparent),radial-gradient(700px 500px at 85% 20%,#6d28d955,transparent),#050816;z-index:-2}
+.orbit{position:fixed;width:520px;height:520px;border:1px solid #22d3ee33;border-radius:50%;right:-160px;top:-160px;animation:spin 28s linear infinite;z-index:-1}
+.orbit:before,.orbit:after{content:"";position:absolute;inset:60px;border:1px solid #a78bfa33;border-radius:50%;transform:rotate(60deg)}
+.orbit:after{transform:rotate(120deg)}@keyframes spin{to{transform:rotate(360deg)}}
+header{max-width:1180px;margin:auto;padding:64px 22px 24px;text-align:center;animation:up .8s both}
+@keyframes up{from{opacity:0;transform:translateY(24px)}}
+.eyebrow{color:#22d3ee;letter-spacing:.28em;font-size:12px;text-transform:uppercase}
+h1{font-size:clamp(44px,8vw,88px);margin:12px 0;background:linear-gradient(90deg,#22d3ee,#a78bfa,#f472b6);-webkit-background-clip:text;color:transparent}
+.sub{color:#a5b4fc;max-width:680px;margin:auto;line-height:1.7}
+.links{display:flex;gap:12px;justify-content:center;flex-wrap:wrap;margin:26px 0}
+.btn{padding:12px 20px;border-radius:999px;text-decoration:none;font-weight:700;background:linear-gradient(90deg,#0891b2,#7c3aed);color:#fff;transition:.25s}
+.btn.ghost{background:transparent;border:1px solid #475569;color:#e2e8f0}.btn:hover{transform:translateY(-3px)}
+.controls{max-width:1180px;margin:auto;padding:10px 22px;display:flex;gap:10px;flex-wrap:wrap;justify-content:center}
+input{flex:1;min-width:240px;max-width:460px;padding:14px 18px;border-radius:999px;border:1px solid #334155;background:#0f172acc;color:#fff;font-size:16px;outline:none}
+input:focus{border-color:#22d3ee;box-shadow:0 0 0 4px #22d3ee22}
+.chip{padding:12px 16px;border-radius:999px;border:1px solid #334155;background:#0f172a;color:#cbd5e1;cursor:pointer}
+.chip.active{background:#22d3ee;color:#082f49;font-weight:800}
+.grid{max-width:1180px;margin:auto;padding:26px 22px 70px;display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:16px}
+.card{position:relative;padding:22px;border-radius:20px;background:linear-gradient(160deg,#111827dd,#0f172add);border:1px solid #1e293b;color:inherit;text-decoration:none;transition:.3s;animation:up .6s both;animation-delay:var(--d);overflow:hidden}
+.card:before{content:"";position:absolute;inset:0;background:radial-gradient(240px circle at var(--x,50%) var(--y,50%),#22d3ee22,transparent 60%);opacity:0;transition:.3s}
+.card:hover{transform:translateY(-6px) scale(1.015);border-color:#22d3ee88}.card:hover:before{opacity:1}
+.atom{font-size:28px;color:#22d3ee;display:inline-block;animation:spin 9s linear infinite}
+.card h3{margin:12px 0 6px;font-size:19px;text-transform:capitalize}.card p{color:#64748b;font-size:13px;word-break:break-all}
+.tag{font-size:11px;padding:5px 9px;border-radius:999px;background:#1e293b;color:#a5b4fc}
+.go{float:right;color:#22d3ee;font-weight:700}footer{text-align:center;color:#64748b;padding:0 20px 44px}
+#empty{display:none;text-align:center;color:#94a3b8;padding:40px}
+@media(max-width:560px){.grid{grid-template-columns:1fr}}
+</style></head><body><div class="bg"></div><div class="orbit"></div>
+<header><div class="eyebrow">⚛ React Showcase</div><h1>Reactprojects</h1>
+<p class="sub">87 subproject folders, one home. Calculators, games, clones, generators and everyday tools — pick one and open it.</p>
+<div class="links"><a class="btn" href="https://github.com/codewithshreyasshetty/Reactprojects">GitHub Repo ↗</a>
+<a class="btn ghost" href="https://codewithshreyasshetty.github.io/shreyas-portfolio/">Portfolio ↗</a></div>
+<p class="sub">by <b>SHREYAS A SHETTY</b></p></header>
+<div class="controls"><input id="q" type="search" placeholder="Search 87 projects… e.g. weather, quiz, clone" aria-label="Search projects">
+<button class="chip active" data-f="All">All</button><button class="chip" data-f="Tools &amp; Apps">Tools &amp; Apps</button>
+<button class="chip" data-f="Games &amp; Fun">Games &amp; Fun</button><button class="chip" data-f="Clones &amp; Landing">Clones &amp; Landing</button></div>
+<main class="grid" id="grid"><a class="card" data-cat="Tools & Apps" data-name="bank-kyc-form" href="Bank-KYC-Form/" style="--d:0ms"><span class="atom">⚛</span><h3>Bank KYC Form</h3><p>Bank-KYC-Form/</p><span class="tag">Tools & Apps</span><span class="go">Open →</span></a>
+<a class="card" data-cat="Tools & Apps" data-name="blob_generator" href="Blob_Generator/" style="--d:60ms"><span class="atom">⚛</span><h3>Blob Generator</h3><p>Blob_Generator/</p><span class="tag">Tools & Apps</span><span class="go">Open →</span></a>
+<a class="card" data-cat="Tools & Apps" data-name="blood_donation_website" href="Blood_Donation_Website/" style="--d:120ms"><span class="atom">⚛</span><h3>Blood Donation Website</h3><p>Blood_Donation_Website/</p><span class="tag">Tools & Apps</span><span class="go">Open →</span></a>
+<a class="card" data-cat="Tools & Apps" data-name="bmi-calculator" href="BMI-Calculator/" style="--d:180ms"><span class="atom">⚛</span><h3>BMI Calculator</h3><p>BMI-Calculator/</p><span class="tag">Tools & Apps</span><span class="go">Open →</span></a>
+<a class="card" data-cat="Tools & Apps" data-name="calculator-react" href="calculator-react/" style="--d:240ms"><span class="atom">⚛</span><h3>calculator react</h3><p>calculator-react/</p><span class="tag">Tools & Apps</span><span class="go">Open →</span></a>
+<a class="card" data-cat="Tools & Apps" data-name="chatgram" href="chatgram/" style="--d:300ms"><span class="atom">⚛</span><h3>chatgram</h3><p>chatgram/</p><span class="tag">Tools & Apps</span><span class="go">Open →</span></a>
+<a class="card" data-cat="Games & Fun" data-name="coin-flipper" href="coin-flipper/" style="--d:360ms"><span class="atom">⚛</span><h3>coin flipper</h3><p>coin-flipper/</p><span class="tag">Games & Fun</span><span class="go">Open →</span></a>
+<a class="card" data-cat="Tools & Apps" data-name="color-palette-generator" href="Color-Palette-Generator/" style="--d:420ms"><span class="atom">⚛</span><h3>Color Palette Generator</h3><p>Color-Palette-Generator/</p><span class="tag">Tools & Apps</span><span class="go">Open →</span></a>
+<a class="card" data-cat="Tools & Apps" data-name="countdown-to-birthday" href="Countdown-To-Birthday/" style="--d:480ms"><span class="atom">⚛</span><h3>Countdown To Birthday</h3><p>Countdown-To-Birthday/</p><span class="tag">Tools & Apps</span><span class="go">Open →</span></a>
+<a class="card" data-cat="Tools & Apps" data-name="covid-19_tracker" href="Covid-19_Tracker/" style="--d:540ms"><span class="atom">⚛</span><h3>Covid 19 Tracker</h3><p>Covid-19_Tracker/</p><span class="tag">Tools & Apps</span><span class="go">Open →</span></a>
+<a class="card" data-cat="Tools & Apps" data-name="credit-card-validator" href="Credit-Card-Validator/" style="--d:600ms"><span class="atom">⚛</span><h3>Credit Card Validator</h3><p>Credit-Card-Validator/</p><span class="tag">Tools & Apps</span><span class="go">Open →</span></a>
+<a class="card" data-cat="Tools & Apps" data-name="cryptoprice-checker" href="CryptoPrice-Checker/" style="--d:660ms"><span class="atom">⚛</span><h3>CryptoPrice Checker</h3><p>CryptoPrice-Checker/</p><span class="tag">Tools & Apps</span><span class="go">Open →</span></a>
+<a class="card" data-cat="Tools & Apps" data-name="currency-converter" href="Currency-Converter/" style="--d:0ms"><span class="atom">⚛</span><h3>Currency Converter</h3><p>Currency-Converter/</p><span class="tag">Tools & Apps</span><span class="go">Open →</span></a>
+<a class="card" data-cat="Tools & Apps" data-name="daily-workout-randomizer" href="Daily-Workout-Randomizer/" style="--d:60ms"><span class="atom">⚛</span><h3>Daily Workout Randomizer</h3><p>Daily-Workout-Randomizer/</p><span class="tag">Tools & Apps</span><span class="go">Open →</span></a>
+<a class="card" data-cat="Games & Fun" data-name="dice-app" href="Dice-App/" style="--d:120ms"><span class="atom">⚛</span><h3>Dice App</h3><p>Dice-App/</p><span class="tag">Games & Fun</span><span class="go">Open →</span></a>
+<a class="card" data-cat="Games & Fun" data-name="draganddrop-board" href="draganddrop-board/" style="--d:180ms"><span class="atom">⚛</span><h3>draganddrop board</h3><p>draganddrop-board/</p><span class="tag">Games & Fun</span><span class="go">Open →</span></a>
+<a class="card" data-cat="Tools & Apps" data-name="e-commerce website" href="E-commerce%20Website/" style="--d:240ms"><span class="atom">⚛</span><h3>E commerce Website</h3><p>E-commerce Website/</p><span class="tag">Tools & Apps</span><span class="go">Open →</span></a>
+<a class="card" data-cat="Tools & Apps" data-name="emoji-search-app" href="Emoji-Search-App/" style="--d:300ms"><span class="atom">⚛</span><h3>Emoji Search App</h3><p>Emoji-Search-App/</p><span class="tag">Tools & Apps</span><span class="go">Open →</span></a>
+<a class="card" data-cat="Tools & Apps" data-name="expense-tracker-react" href="expense-tracker-react/" style="--d:360ms"><span class="atom">⚛</span><h3>expense tracker react</h3><p>expense-tracker-react/</p><span class="tag">Tools & Apps</span><span class="go">Open →</span></a>
+<a class="card" data-cat="Clones & Landing" data-name="farming-landing" href="Farming-landing/" style="--d:420ms"><span class="atom">⚛</span><h3>Farming landing</h3><p>Farming-landing/</p><span class="tag">Clones & Landing</span><span class="go">Open →</span></a>
+<a class="card" data-cat="Games & Fun" data-name="flashlight-toggle-app" href="Flashlight-Toggle-App/" style="--d:480ms"><span class="atom">⚛</span><h3>Flashlight Toggle App</h3><p>Flashlight-Toggle-App/</p><span class="tag">Games & Fun</span><span class="go">Open →</span></a>
+<a class="card" data-cat="Tools & Apps" data-name="frequency-generator" href="Frequency-Generator/" style="--d:540ms"><span class="atom">⚛</span><h3>Frequency Generator</h3><p>Frequency-Generator/</p><span class="tag">Tools & Apps</span><span class="go">Open →</span></a>
+<a class="card" data-cat="Games & Fun" data-name="fruit-matcher-game" href="Fruit-Matcher-Game/" style="--d:600ms"><span class="atom">⚛</span><h3>Fruit Matcher Game</h3><p>Fruit-Matcher-Game/</p><span class="tag">Games & Fun</span><span class="go">Open →</span></a>
+<a class="card" data-cat="Games & Fun" data-name="fun-fact generator" href="Fun-Fact%20Generator/" style="--d:660ms"><span class="atom">⚛</span><h3>Fun Fact Generator</h3><p>Fun-Fact Generator/</p><span class="tag">Games & Fun</span><span class="go">Open →</span></a>
+<a class="card" data-cat="Games & Fun" data-name="gif generator" href="GIF%20Generator/" style="--d:0ms"><span class="atom">⚛</span><h3>GIF Generator</h3><p>GIF Generator/</p><span class="tag">Games & Fun</span><span class="go">Open →</span></a>
+<a class="card" data-cat="Games & Fun" data-name="guess-the-number-react-app-main" href="Guess-the-number-react-app-main/" style="--d:60ms"><span class="atom">⚛</span><h3>Guess the number react app main</h3><p>Guess-the-number-react-app-main/</p><span class="tag">Games & Fun</span><span class="go">Open →</span></a>
+<a class="card" data-cat="Tools & Apps" data-name="hex-rgb converter" href="HEX-RGB%20Converter/" style="--d:120ms"><span class="atom">⚛</span><h3>HEX RGB Converter</h3><p>HEX-RGB Converter/</p><span class="tag">Tools & Apps</span><span class="go">Open →</span></a>
+<a class="card" data-cat="Tools & Apps" data-name="inotebook" href="inotebook/" style="--d:180ms"><span class="atom">⚛</span><h3>inotebook</h3><p>inotebook/</p><span class="tag">Tools & Apps</span><span class="go">Open →</span></a>
+<a class="card" data-cat="Tools & Apps" data-name="interestrate-calculator" href="InterestRate-Calculator/" style="--d:240ms"><span class="atom">⚛</span><h3>InterestRate Calculator</h3><p>InterestRate-Calculator/</p><span class="tag">Tools & Apps</span><span class="go">Open →</span></a>
+<a class="card" data-cat="Tools & Apps" data-name="ip-info" href="ip-info/" style="--d:300ms"><span class="atom">⚛</span><h3>ip info</h3><p>ip-info/</p><span class="tag">Tools & Apps</span><span class="go">Open →</span></a>
+<a class="card" data-cat="Tools & Apps" data-name="learning streak tracker" href="Learning%20Streak%20Tracker/" style="--d:360ms"><span class="atom">⚛</span><h3>Learning Streak Tracker</h3><p>Learning Streak Tracker/</p><span class="tag">Tools & Apps</span><span class="go">Open →</span></a>
+<a class="card" data-cat="Tools & Apps" data-name="markdown-previewer" href="Markdown-Previewer/" style="--d:420ms"><span class="atom">⚛</span><h3>Markdown Previewer</h3><p>Markdown-Previewer/</p><span class="tag">Tools & Apps</span><span class="go">Open →</span></a>
+<a class="card" data-cat="Tools & Apps" data-name="medicine-delivery-app" href="Medicine-Delivery-app/" style="--d:480ms"><span class="atom">⚛</span><h3>Medicine Delivery app</h3><p>Medicine-Delivery-app/</p><span class="tag">Tools & Apps</span><span class="go">Open →</span></a>
+<a class="card" data-cat="Games & Fun" data-name="meme-app-react" href="meme-app-react/" style="--d:540ms"><span class="atom">⚛</span><h3>meme app react</h3><p>meme-app-react/</p><span class="tag">Games & Fun</span><span class="go">Open →</span></a>
+<a class="card" data-cat="Games & Fun" data-name="meme-generator" href="MEME-generator/" style="--d:600ms"><span class="atom">⚛</span><h3>MEME generator</h3><p>MEME-generator/</p><span class="tag">Games & Fun</span><span class="go">Open →</span></a>
+<a class="card" data-cat="Tools & Apps" data-name="mood-tracker" href="mood-tracker/" style="--d:660ms"><span class="atom">⚛</span><h3>mood tracker</h3><p>mood-tracker/</p><span class="tag">Tools & Apps</span><span class="go">Open →</span></a>
+<a class="card" data-cat="Tools & Apps" data-name="myth-weaver" href="Myth-Weaver/" style="--d:0ms"><span class="atom">⚛</span><h3>Myth Weaver</h3><p>Myth-Weaver/</p><span class="tag">Tools & Apps</span><span class="go">Open →</span></a>
+<a class="card" data-cat="Tools & Apps" data-name="nft-marketplace" href="nft-marketplace/" style="--d:60ms"><span class="atom">⚛</span><h3>nft marketplace</h3><p>nft-marketplace/</p><span class="tag">Tools & Apps</span><span class="go">Open →</span></a>
+<a class="card" data-cat="Tools & Apps" data-name="otp" href="OTP/" style="--d:120ms"><span class="atom">⚛</span><h3>OTP</h3><p>OTP/</p><span class="tag">Tools & Apps</span><span class="go">Open →</span></a>
+<a class="card" data-cat="Tools & Apps" data-name="patreon" href="patreon/" style="--d:180ms"><span class="atom">⚛</span><h3>patreon</h3><p>patreon/</p><span class="tag">Tools & Apps</span><span class="go">Open →</span></a>
+<a class="card" data-cat="Clones & Landing" data-name="personal portfolio" href="Personal%20Portfolio/" style="--d:240ms"><span class="atom">⚛</span><h3>Personal Portfolio</h3><p>Personal Portfolio/</p><span class="tag">Clones & Landing</span><span class="go">Open →</span></a>
+<a class="card" data-cat="Tools & Apps" data-name="personalised-greeting-generator" href="personalised-greeting-generator/" style="--d:300ms"><span class="atom">⚛</span><h3>personalised greeting generator</h3><p>personalised-greeting-generator/</p><span class="tag">Tools & Apps</span><span class="go">Open →</span></a>
+<a class="card" data-cat="Clones & Landing" data-name="photoshop-clone" href="Photoshop-Clone/" style="--d:360ms"><span class="atom">⚛</span><h3>Photoshop Clone</h3><p>Photoshop-Clone/</p><span class="tag">Clones & Landing</span><span class="go">Open →</span></a>
+<a class="card" data-cat="Tools & Apps" data-name="positive-news" href="Positive-News/" style="--d:420ms"><span class="atom">⚛</span><h3>Positive News</h3><p>Positive-News/</p><span class="tag">Tools & Apps</span><span class="go">Open →</span></a>
+<a class="card" data-cat="Tools & Apps" data-name="profileapi" href="ProfileAPI/" style="--d:480ms"><span class="atom">⚛</span><h3>ProfileAPI</h3><p>ProfileAPI/</p><span class="tag">Tools & Apps</span><span class="go">Open →</span></a>
+<a class="card" data-cat="Tools & Apps" data-name="qr_generator" href="QR_Generator/" style="--d:540ms"><span class="atom">⚛</span><h3>QR Generator</h3><p>QR_Generator/</p><span class="tag">Tools & Apps</span><span class="go">Open →</span></a>
+<a class="card" data-cat="Games & Fun" data-name="quiz-game" href="Quiz-Game/" style="--d:600ms"><span class="atom">⚛</span><h3>Quiz Game</h3><p>Quiz-Game/</p><span class="tag">Games & Fun</span><span class="go">Open →</span></a>
+<a class="card" data-cat="Tools & Apps" data-name="quotesgenerator" href="quotesgenerator/" style="--d:660ms"><span class="atom">⚛</span><h3>quotesgenerator</h3><p>quotesgenerator/</p><span class="tag">Tools & Apps</span><span class="go">Open →</span></a>
+<a class="card" data-cat="Tools & Apps" data-name="random-travel-destination-suggester" href="Random-Travel-Destination-Suggester/" style="--d:0ms"><span class="atom">⚛</span><h3>Random Travel Destination Suggester</h3><p>Random-Travel-Destination-Suggester/</p><span class="tag">Tools & Apps</span><span class="go">Open →</span></a>
+<a class="card" data-cat="Tools & Apps" data-name="react-bank-ui" href="React-Bank-UI/" style="--d:60ms"><span class="atom">⚛</span><h3>React Bank UI</h3><p>React-Bank-UI/</p><span class="tag">Tools & Apps</span><span class="go">Open →</span></a>
+<a class="card" data-cat="Tools & Apps" data-name="react-file-size-converter" href="react-file-size-converter/" style="--d:120ms"><span class="atom">⚛</span><h3>react file size converter</h3><p>react-file-size-converter/</p><span class="tag">Tools & Apps</span><span class="go">Open →</span></a>
+<a class="card" data-cat="Tools & Apps" data-name="react-music-player" href="react-music-player/" style="--d:180ms"><span class="atom">⚛</span><h3>react music player</h3><p>react-music-player/</p><span class="tag">Tools & Apps</span><span class="go">Open →</span></a>
+<a class="card" data-cat="Tools & Apps" data-name="react-password-manager" href="React-password-manager/" style="--d:240ms"><span class="atom">⚛</span><h3>React password manager</h3><p>React-password-manager/</p><span class="tag">Tools & Apps</span><span class="go">Open →</span></a>
+<a class="card" data-cat="Tools & Apps" data-name="react-score" href="React-Score/" style="--d:300ms"><span class="atom">⚛</span><h3>React Score</h3><p>React-Score/</p><span class="tag">Tools & Apps</span><span class="go">Open →</span></a>
+<a class="card" data-cat="Tools & Apps" data-name="react-stopwatch" href="react-stopwatch/" style="--d:360ms"><span class="atom">⚛</span><h3>react stopwatch</h3><p>react-stopwatch/</p><span class="tag">Tools & Apps</span><span class="go">Open →</span></a>
+<a class="card" data-cat="Games & Fun" data-name="react-tenzies-game" href="react-tenzies-game/" style="--d:420ms"><span class="atom">⚛</span><h3>react tenzies game</h3><p>react-tenzies-game/</p><span class="tag">Games & Fun</span><span class="go">Open →</span></a>
+<a class="card" data-cat="Tools & Apps" data-name="react-todo-app" href="react-todo-app/" style="--d:480ms"><span class="atom">⚛</span><h3>react todo app</h3><p>react-todo-app/</p><span class="tag">Tools & Apps</span><span class="go">Open →</span></a>
+<a class="card" data-cat="Tools & Apps" data-name="react-weather-app" href="React-Weather-app/" style="--d:540ms"><span class="atom">⚛</span><h3>React Weather app</h3><p>React-Weather-app/</p><span class="tag">Tools & Apps</span><span class="go">Open →</span></a>
+<a class="card" data-cat="Tools & Apps" data-name="react_password_generator" href="react_password_generator/" style="--d:600ms"><span class="atom">⚛</span><h3>react password generator</h3><p>react_password_generator/</p><span class="tag">Tools & Apps</span><span class="go">Open →</span></a>
+<a class="card" data-cat="Tools & Apps" data-name="reaction-time-tester" href="Reaction-Time-Tester/" style="--d:660ms"><span class="atom">⚛</span><h3>Reaction Time Tester</h3><p>Reaction-Time-Tester/</p><span class="tag">Tools & Apps</span><span class="go">Open →</span></a>
+<a class="card" data-cat="Clones & Landing" data-name="reactportfolio" href="reactPortfolio/" style="--d:0ms"><span class="atom">⚛</span><h3>reactPortfolio</h3><p>reactPortfolio/</p><span class="tag">Clones & Landing</span><span class="go">Open →</span></a>
+<a class="card" data-cat="Tools & Apps" data-name="recipe-finder" href="Recipe-Finder/" style="--d:60ms"><span class="atom">⚛</span><h3>Recipe Finder</h3><p>Recipe-Finder/</p><span class="tag">Tools & Apps</span><span class="go">Open →</span></a>
+<a class="card" data-cat="Tools & Apps" data-name="resume builder" href="Resume%20builder/" style="--d:120ms"><span class="atom">⚛</span><h3>Resume builder</h3><p>Resume builder/</p><span class="tag">Tools & Apps</span><span class="go">Open →</span></a>
+<a class="card" data-cat="Games & Fun" data-name="rgb-color-guesser" href="RGB-Color-Guesser/" style="--d:180ms"><span class="atom">⚛</span><h3>RGB Color Guesser</h3><p>RGB-Color-Guesser/</p><span class="tag">Games & Fun</span><span class="go">Open →</span></a>
+<a class="card" data-cat="Games & Fun" data-name="riot-games-landing-page-clone" href="Riot-Games-Landing-Page-Clone/" style="--d:240ms"><span class="atom">⚛</span><h3>Riot Games Landing Page Clone</h3><p>Riot-Games-Landing-Page-Clone/</p><span class="tag">Games & Fun</span><span class="go">Open →</span></a>
+<a class="card" data-cat="Tools & Apps" data-name="shopapp redux" href="shopapp%20redux/" style="--d:300ms"><span class="atom">⚛</span><h3>shopapp redux</h3><p>shopapp redux/</p><span class="tag">Tools & Apps</span><span class="go">Open →</span></a>
+<a class="card" data-cat="Tools & Apps" data-name="simple-auth-kit" href="simple-auth-kit/" style="--d:360ms"><span class="atom">⚛</span><h3>simple auth kit</h3><p>simple-auth-kit/</p><span class="tag">Tools & Apps</span><span class="go">Open →</span></a>
+<a class="card" data-cat="Tools & Apps" data-name="simple-horoscope-generator" href="Simple-Horoscope-Generator/" style="--d:420ms"><span class="atom">⚛</span><h3>Simple Horoscope Generator</h3><p>Simple-Horoscope-Generator/</p><span class="tag">Tools & Apps</span><span class="go">Open →</span></a>
+<a class="card" data-cat="Tools & Apps" data-name="simple-movie-search-app" href="simple-movie-search-app/" style="--d:480ms"><span class="atom">⚛</span><h3>simple movie search app</h3><p>simple-movie-search-app/</p><span class="tag">Tools & Apps</span><span class="go">Open →</span></a>
+<a class="card" data-cat="Tools & Apps" data-name="soritng_algorithm_visualizer" href="soritng_algorithm_visualizer/" style="--d:540ms"><span class="atom">⚛</span><h3>soritng algorithm visualizer</h3><p>soritng_algorithm_visualizer/</p><span class="tag">Tools & Apps</span><span class="go">Open →</span></a>
+<a class="card" data-cat="Clones & Landing" data-name="spotify-clone" href="Spotify-Clone/" style="--d:600ms"><span class="atom">⚛</span><h3>Spotify Clone</h3><p>Spotify-Clone/</p><span class="tag">Clones & Landing</span><span class="go">Open →</span></a>
+<a class="card" data-cat="Clones & Landing" data-name="stackoverflow-clone" href="Stackoverflow-Clone/" style="--d:660ms"><span class="atom">⚛</span><h3>Stackoverflow Clone</h3><p>Stackoverflow-Clone/</p><span class="tag">Clones & Landing</span><span class="go">Open →</span></a>
+<a class="card" data-cat="Tools & Apps" data-name="stock_dashboard" href="Stock_Dashboard/" style="--d:0ms"><span class="atom">⚛</span><h3>Stock Dashboard</h3><p>Stock_Dashboard/</p><span class="tag">Tools & Apps</span><span class="go">Open →</span></a>
+<a class="card" data-cat="Tools & Apps" data-name="submissionform-react" href="SubmissionForm-React/" style="--d:60ms"><span class="atom">⚛</span><h3>SubmissionForm React</h3><p>SubmissionForm-React/</p><span class="tag">Tools & Apps</span><span class="go">Open →</span></a>
+<a class="card" data-cat="Tools & Apps" data-name="task-manager-app" href="Task-Manager-App/" style="--d:120ms"><span class="atom">⚛</span><h3>Task Manager App</h3><p>Task-Manager-App/</p><span class="tag">Tools & Apps</span><span class="go">Open →</span></a>
+<a class="card" data-cat="Tools & Apps" data-name="taskify-project" href="Taskify-Project/" style="--d:180ms"><span class="atom">⚛</span><h3>Taskify Project</h3><p>Taskify-Project/</p><span class="tag">Tools & Apps</span><span class="go">Open →</span></a>
+<a class="card" data-cat="Tools & Apps" data-name="text_to_speech" href="text_to_speech/" style="--d:240ms"><span class="atom">⚛</span><h3>text to speech</h3><p>text_to_speech/</p><span class="tag">Tools & Apps</span><span class="go">Open →</span></a>
+<a class="card" data-cat="Games & Fun" data-name="tic-tac-toe" href="Tic-Tac-toe/" style="--d:300ms"><span class="atom">⚛</span><h3>Tic Tac toe</h3><p>Tic-Tac-toe/</p><span class="tag">Games & Fun</span><span class="go">Open →</span></a>
+<a class="card" data-cat="Tools & Apps" data-name="tip-calculator" href="Tip-Calculator/" style="--d:360ms"><span class="atom">⚛</span><h3>Tip Calculator</h3><p>Tip-Calculator/</p><span class="tag">Tools & Apps</span><span class="go">Open →</span></a>
+<a class="card" data-cat="Tools & Apps" data-name="tokenconversion-calculator" href="TokenConversion-Calculator/" style="--d:420ms"><span class="atom">⚛</span><h3>TokenConversion Calculator</h3><p>TokenConversion-Calculator/</p><span class="tag">Tools & Apps</span><span class="go">Open →</span></a>
+<a class="card" data-cat="Clones & Landing" data-name="twitter_clone" href="twitter_clone/" style="--d:480ms"><span class="atom">⚛</span><h3>twitter clone</h3><p>twitter_clone/</p><span class="tag">Clones & Landing</span><span class="go">Open →</span></a>
+<a class="card" data-cat="Tools & Apps" data-name="typing-test" href="Typing-test/" style="--d:540ms"><span class="atom">⚛</span><h3>Typing test</h3><p>Typing-test/</p><span class="tag">Tools & Apps</span><span class="go">Open →</span></a>
+<a class="card" data-cat="Tools & Apps" data-name="wallet" href="wallet/" style="--d:600ms"><span class="atom">⚛</span><h3>wallet</h3><p>wallet/</p><span class="tag">Tools & Apps</span><span class="go">Open →</span></a>
+<a class="card" data-cat="Tools & Apps" data-name="water-intake-tracker" href="Water-Intake-Tracker/" style="--d:660ms"><span class="atom">⚛</span><h3>Water Intake Tracker</h3><p>Water-Intake-Tracker/</p><span class="tag">Tools & Apps</span><span class="go">Open →</span></a>
+<a class="card" data-cat="Clones & Landing" data-name="web3_landing_page" href="web3_landing_page/" style="--d:0ms"><span class="atom">⚛</span><h3>web3 landing page</h3><p>web3_landing_page/</p><span class="tag">Clones & Landing</span><span class="go">Open →</span></a>
+<a class="card" data-cat="Tools & Apps" data-name="weight-converter" href="Weight-Converter/" style="--d:60ms"><span class="atom">⚛</span><h3>Weight Converter</h3><p>Weight-Converter/</p><span class="tag">Tools & Apps</span><span class="go">Open →</span></a>
+<a class="card" data-cat="Clones & Landing" data-name="youtube-clone" href="youtube-clone/" style="--d:120ms"><span class="atom">⚛</span><h3>youtube clone</h3><p>youtube-clone/</p><span class="tag">Clones & Landing</span><span class="go">Open →</span></a>
+</main><div id="empty">No projects match — try another search.</div>
+<footer>Reactprojects · by SHREYAS A SHETTY · <a style="color:#22d3ee" href="https://codewithshreyasshetty.github.io/shreyas-portfolio/">Portfolio</a></footer>
+<script>
+let f='All';const q=document.getElementById('q');
+function apply(){let n=0;document.querySelectorAll('.card').forEach(c=>{const ok=(f==='All'||c.dataset.cat===f)&&c.dataset.name.includes(q.value.toLowerCase().trim());c.style.display=ok?'':'none';if(ok)n++});document.getElementById('empty').style.display=n?'none':'block'}
+q.addEventListener('input',apply);
+document.querySelectorAll('.chip').forEach(b=>b.onclick=()=>{document.querySelectorAll('.chip').forEach(x=>x.classList.remove('active'));b.classList.add('active');f=b.dataset.f;apply()});
+document.querySelectorAll('.card').forEach(c=>c.addEventListener('pointermove',e=>{const r=c.getBoundingClientRect();c.style.setProperty('--x',((e.clientX-r.left)/r.width*100)+'%');c.style.setProperty('--y',((e.clientY-r.top)/r.height*100)+'%')}));
+</script></body></html>
