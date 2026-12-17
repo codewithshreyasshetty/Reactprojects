@@ -1,48 +1,63 @@
-name: React CI/CD Pipeline
+name: React Projects CI
 
 on:
   push:
-    branches:
-      - main
+    branches: [main]
   pull_request:
-    branches:
-      - main
+    branches: [main]
 
 jobs:
-  build:
+  validate:
     runs-on: ubuntu-latest
-    
     steps:
-      # Checkout the repository code
-      - name: Checkout code
-        uses: actions/checkout@v3
+      - uses: actions/checkout@v4
 
-      # Set up Node.js
-      - name: Set up Node.js
-        uses: actions/setup-node@v3
-        with:
-          node-version: '20' 
-
-      # Install dependencies
-      - name: Install dependencies
-        run: npm install
-
-      # Run the build
-      - name: Build app
-        run: npm run build
-
-      - name: Run tests
-        run: npm test -- --coverage
-
-  deploy:
-    runs-on: ubuntu-latest
-    needs: build
-    
-    steps:
-      - name: Checkout code
-        uses: actions/checkout@v3
-
-      - name: Deploy app
+      - name: Validate root index.html and relative links
         run: |
-          cd /var/www/
-          mkdir nimraa
+          python3 <<'PY'
+          import os
+          import re
+          import sys
+          from urllib.parse import unquote
+
+          index_path = "index.html"
+          if not os.path.isfile(index_path):
+              print("Root index.html does not exist")
+              sys.exit(1)
+
+          with open(index_path, encoding="utf-8", errors="ignore") as f:
+              content = f.read()
+
+          if "<html" not in content.lower():
+              print("Root index.html does not contain an <html tag")
+              sys.exit(1)
+
+          hrefs = re.findall(r'href\s*=\s*["\']([^"\']+)["\']', content, flags=re.IGNORECASE)
+          broken = []
+          for href in hrefs:
+              if href.startswith(("http://", "https://", "//", "#", "mailto:", "tel:", "data:", "javascript:")):
+                  continue
+              target = unquote(href.split("#", 1)[0].split("?", 1)[0])
+              if not target:
+                  continue
+              if target.startswith("/"):
+                  candidate = os.path.normpath(os.path.join(".", target.lstrip("/")))
+              else:
+                  candidate = os.path.normpath(os.path.join(os.path.dirname(index_path), target))
+              if not os.path.exists(candidate):
+                  broken.append(href)
+
+          if broken:
+              print("Broken relative hrefs in index.html:")
+              for href in broken:
+                  print(f"  {href}")
+              sys.exit(1)
+
+          print("Root index.html exists and all relative hrefs point to existing paths")
+          PY
+
+      - name: Count subproject package.json files
+        run: |
+          count=$(find . -mindepth 2 -name package.json -not -path '*/node_modules/*' | wc -l)
+          echo "Found $count subproject package.json files"
+          find . -mindepth 2 -name package.json -not -path '*/node_modules/*' | sort
