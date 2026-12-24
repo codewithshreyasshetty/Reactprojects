@@ -50,5 +50,8 @@
 	},
 	"devDependencies": {
 		"eslint-config-wesbos": "^3.0.2"
+	},
+	"overrides": {
+		"http-cache-semantics": "^4.3.0"
 	}
 }
